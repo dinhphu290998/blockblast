@@ -1,0 +1,14 @@
+{
+  "name": "BlockPuzzle",
+  "uuid": "8f233126-a6f9-47b6-bb90-8f02db978ee6",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "lucide": "^1.30.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
